@@ -19,6 +19,12 @@
 | :--- | :--- | :--- | :--- |
 | **[StageDeck](https://github.com/selftalkboss/StageDeck)** | 多屏前台可视化调度台：把底部小副屏变成实时缩略图切窗中控台＋翻译生词本＋待办记事夹（~1.1 MB 纯原生 Swift，可选同步 Notion） | macOS 13+ (M 系列 / Intel) | MIT |
 
+<p align="center">
+  <a href="https://github.com/selftalkboss/StageDeck">
+    <img src="https://raw.githubusercontent.com/selftalkboss/StageDeck/main/assets/desk_keyboard_deck.jpg" alt="总裁的办公桌 · StageDeck" width="760" />
+  </a>
+</p>
+
 ---
 
 ### 💬 欢迎交流
